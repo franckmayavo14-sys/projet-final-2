@@ -1,0 +1,26 @@
+
+
+
+
+.hero{
+   background-image: url(images/vitrine-boutique.jpeg);
+   background-size: cover;
+   background-position: center;
+   height: 100vh;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   text-align: center;
+   color: white;
+}
+
+.footer{
+   background: linear-gradient(0,0,0,0.7 rgba(0,0,0,0.7)), url(images/footer-bg.jpeg);
+   color: white;
+   padding: 40px 0;
+}
+.footer .container{
+   display: flex;
+   justify-content: space-between;
+   flex-wrap: wrap;
+}
