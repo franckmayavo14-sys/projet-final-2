@@ -1,6 +1,18 @@
 
 
+ .card{
+   transimition: tranforme 0.3s ease;
+   overflow: hidden;
 
+}
+
+.card:hover{
+   transform: scale(1.05);
+   box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+.products-img:hover {
+   opacity: 0.9;
+}
 
 .hero{
    background-image: url(images/vitrine-boutique.jpeg);
@@ -23,4 +35,3 @@
    display: flex;
    justify-content: space-between;
    flex-wrap: wrap;
-}
